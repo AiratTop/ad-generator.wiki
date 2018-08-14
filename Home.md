@@ -3,7 +3,10 @@
 * [Примеры шаблонов](https://github.com/AiratHalitov/ad-generator/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D0%BE%D0%B2)
 
 ## О плагине
-* [Вопрос или предложение](https://github.com/AiratHalitov/ad-generator/issues)
+* [Bug report](https://github.com/AiratHalitov/ad-generator/issues/new?template=bug_report.md)
+* [Feature request](https://github.com/AiratHalitov/ad-generator/issues/new?template=feature_request.md)
+* [Issues](https://github.com/AiratHalitov/ad-generator/issues)
+* [Milestones](https://github.com/AiratHalitov/ad-generator/milestones)
 * [Changelog](https://github.com/AiratHalitov/ad-generator/blob/master/CHANGELOG.md)
 * [Contributing](https://github.com/AiratHalitov/ad-generator/blob/master/CONTRIBUTING.md)
 * [Code of Conduct](https://github.com/AiratHalitov/ad-generator/blob/master/CODE_OF_CONDUCT.md)
