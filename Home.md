@@ -9,5 +9,3 @@
 * [Issues](https://github.com/AiratHalitov/ad-generator/issues)
 * [Milestones](https://github.com/AiratHalitov/ad-generator/milestones)
 * [Changelog](https://github.com/AiratHalitov/ad-generator/blob/master/CHANGELOG.md)
-* [Contributing](https://github.com/AiratHalitov/ad-generator/blob/master/CONTRIBUTING.md)
-* [Code of Conduct](https://github.com/AiratHalitov/ad-generator/blob/master/CODE_OF_CONDUCT.md)
